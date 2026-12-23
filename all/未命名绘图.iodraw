@@ -17,7 +17,7 @@
           <mxGeometry x="218" y="351" width="151" height="151" as="geometry" />
         </mxCell>
         <mxCell id="mZaGJj5tZs57-CT8iJ-v-5" value="validateDesired 通过?" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="510" y="400" width="203" height="203" as="geometry" />
+          <mxGeometry x="487" y="430" width="203" height="203" as="geometry" />
         </mxCell>
         <mxCell id="mZaGJj5tZs57-CT8iJ-v-6" value="报 TgValueOutOfRange&#xa;failDesired(InvalidValue)" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="350" y="670" width="235" height="66" as="geometry" />
@@ -29,7 +29,7 @@
           <mxGeometry x="491" y="839" width="199" height="49" as="geometry" />
         </mxCell>
         <mxCell id="mZaGJj5tZs57-CT8iJ-v-9" value="模式变化且正在充气?" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="920" y="640" width="199" height="199" as="geometry" />
+          <mxGeometry x="920" y="700" width="199" height="199" as="geometry" />
         </mxCell>
         <mxCell id="mZaGJj5tZs57-CT8iJ-v-10" value="报 TgModeLockedWhileInsufflating&#xa;failDesired(Rejected)" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="736" y="928" width="259" height="101" as="geometry" />
