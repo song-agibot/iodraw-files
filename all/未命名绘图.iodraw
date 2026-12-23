@@ -23,10 +23,10 @@
           <mxGeometry x="210" y="650" width="235" height="66" as="geometry" />
         </mxCell>
         <mxCell id="mZaGJj5tZs57-CT8iJ-v-7" value="需要关充气?" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="660" y="650" width="135" height="135" as="geometry" />
+          <mxGeometry x="570" y="640" width="135" height="135" as="geometry" />
         </mxCell>
         <mxCell id="mZaGJj5tZs57-CT8iJ-v-8" value="CTL 0x07 00 关充气" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="491" y="839" width="199" height="49" as="geometry" />
+          <mxGeometry x="380" y="830" width="199" height="49" as="geometry" />
         </mxCell>
         <mxCell id="mZaGJj5tZs57-CT8iJ-v-9" value="模式变化且正在充气?" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="920" y="700" width="199" height="199" as="geometry" />
