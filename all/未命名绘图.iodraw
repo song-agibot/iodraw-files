@@ -29,28 +29,28 @@
           <mxGeometry x="207" y="1132" width="199" height="49" as="geometry" />
         </mxCell>
         <mxCell id="mZaGJj5tZs57-CT8iJ-v-9" value="模式变化且正在充气?" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="780" y="850" width="199" height="199" as="geometry" />
+          <mxGeometry x="774" y="920" width="199" height="199" as="geometry" />
         </mxCell>
         <mxCell id="mZaGJj5tZs57-CT8iJ-v-10" value="报 TgModeLockedWhileInsufflating&#xa;failDesired(Rejected)" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="272" y="1345" width="259" height="101" as="geometry" />
+          <mxGeometry x="590" y="1208" width="259" height="101" as="geometry" />
         </mxCell>
         <mxCell id="mZaGJj5tZs57-CT8iJ-v-11" value="按固定顺序差分:&#xa;0x05 模式 → 0x03 压力 →&#xa;0x01 流量档位 → 0x04 流量预设 →&#xa;0x02 排烟 → 0x06 加热 →&#xa;0x08 报警音量 → 0x09 清量" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1000" y="1208" width="258" height="137" as="geometry" />
+          <mxGeometry x="899" y="1191" width="258" height="137" as="geometry" />
         </mxCell>
         <mxCell id="mZaGJj5tZs57-CT8iJ-v-12" value="存在差异字段?" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="634" y="1514" width="151" height="151" as="geometry" />
+          <mxGeometry x="952" y="1377" width="151" height="151" as="geometry" />
         </mxCell>
         <mxCell id="mZaGJj5tZs57-CT8iJ-v-13" value="发送一条 CTL 命令&#xa;应答后继续 pump()" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="504" y="1771" width="196" height="66" as="geometry" />
+          <mxGeometry x="822" y="1634" width="196" height="66" as="geometry" />
         </mxCell>
         <mxCell id="mZaGJj5tZs57-CT8iJ-v-14" value="需要开充气?" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="750" y="1737" width="135" height="135" as="geometry" />
+          <mxGeometry x="1068" y="1600" width="135" height="135" as="geometry" />
         </mxCell>
         <mxCell id="mZaGJj5tZs57-CT8iJ-v-15" value="CTL 0x07 01 开充气" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="581" y="1953" width="199" height="49" as="geometry" />
+          <mxGeometry x="899" y="1816" width="199" height="49" as="geometry" />
         </mxCell>
         <mxCell id="mZaGJj5tZs57-CT8iJ-v-16" value="全部达成&#xa;commandResult(seq, true)" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="830" y="1944" width="249" height="66" as="geometry" />
+          <mxGeometry x="1148" y="1807" width="249" height="66" as="geometry" />
         </mxCell>
         <mxCell id="mZaGJj5tZs57-CT8iJ-v-17" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=0.99;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="mZaGJj5tZs57-CT8iJ-v-1" target="mZaGJj5tZs57-CT8iJ-v-2">
           <mxGeometry relative="1" as="geometry">
@@ -117,14 +117,14 @@
         <mxCell id="mZaGJj5tZs57-CT8iJ-v-26" value="是" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.94;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="mZaGJj5tZs57-CT8iJ-v-9" target="mZaGJj5tZs57-CT8iJ-v-10">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="401" y="1291" />
+              <mxPoint x="719" y="1154" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="mZaGJj5tZs57-CT8iJ-v-27" value="否" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.94;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="mZaGJj5tZs57-CT8iJ-v-9" target="mZaGJj5tZs57-CT8iJ-v-11">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="709" y="1291" />
+              <mxPoint x="1027" y="1154" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -136,28 +136,28 @@
         <mxCell id="mZaGJj5tZs57-CT8iJ-v-29" value="是" style="curved=1;startArrow=none;endArrow=block;exitX=0.02;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="mZaGJj5tZs57-CT8iJ-v-12" target="mZaGJj5tZs57-CT8iJ-v-13">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="602" y="1701" />
+              <mxPoint x="920" y="1564" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="mZaGJj5tZs57-CT8iJ-v-30" value="否" style="curved=1;startArrow=none;endArrow=block;exitX=0.98;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="mZaGJj5tZs57-CT8iJ-v-12" target="mZaGJj5tZs57-CT8iJ-v-14">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="817" y="1701" />
+              <mxPoint x="1135" y="1564" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="mZaGJj5tZs57-CT8iJ-v-31" value="是" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.87;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="mZaGJj5tZs57-CT8iJ-v-14" target="mZaGJj5tZs57-CT8iJ-v-15">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="680" y="1908" />
+              <mxPoint x="998" y="1771" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="mZaGJj5tZs57-CT8iJ-v-32" value="否" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.87;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="mZaGJj5tZs57-CT8iJ-v-14" target="mZaGJj5tZs57-CT8iJ-v-16">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="954" y="1908" />
+              <mxPoint x="1272" y="1771" />
             </Array>
           </mxGeometry>
         </mxCell>
