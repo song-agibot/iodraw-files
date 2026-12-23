@@ -11,7 +11,7 @@
           <mxGeometry x="120" y="89" width="190" height="190" as="geometry" />
         </mxCell>
         <mxCell id="mZaGJj5tZs57-CT8iJ-v-3" value="返回" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="70" y="651" width="92" height="49" as="geometry" />
+          <mxGeometry x="60" y="370" width="92" height="49" as="geometry" />
         </mxCell>
         <mxCell id="mZaGJj5tZs57-CT8iJ-v-4" value="已有在途命令?" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="218" y="351" width="151" height="151" as="geometry" />
