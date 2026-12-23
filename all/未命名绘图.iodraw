@@ -26,7 +26,7 @@
           <mxGeometry x="380" y="810" width="135" height="135" as="geometry" />
         </mxCell>
         <mxCell id="mZaGJj5tZs57-CT8iJ-v-8" value="CTL 0x07 00 关充气" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="207" y="1132" width="199" height="49" as="geometry" />
+          <mxGeometry x="170" y="1083" width="199" height="49" as="geometry" />
         </mxCell>
         <mxCell id="mZaGJj5tZs57-CT8iJ-v-9" value="模式变化且正在充气?" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="599" y="884" width="199" height="199" as="geometry" />
@@ -95,9 +95,7 @@
         </mxCell>
         <mxCell id="mZaGJj5tZs57-CT8iJ-v-23" value="是" style="curved=1;startArrow=none;endArrow=block;exitX=0.93;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="mZaGJj5tZs57-CT8iJ-v-5" target="mZaGJj5tZs57-CT8iJ-v-7">
           <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="431" y="813" />
-            </Array>
+            <Array as="points" />
           </mxGeometry>
         </mxCell>
         <mxCell id="mZaGJj5tZs57-CT8iJ-v-24" value="是" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.91;entryX=0.5;entryY=-0.01;rounded=0;" edge="1" parent="1" source="mZaGJj5tZs57-CT8iJ-v-7" target="mZaGJj5tZs57-CT8iJ-v-8">
