@@ -29,13 +29,13 @@
           <mxGeometry x="207" y="1132" width="199" height="49" as="geometry" />
         </mxCell>
         <mxCell id="mZaGJj5tZs57-CT8iJ-v-9" value="模式变化且正在充气?" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="456" y="1057" width="199" height="199" as="geometry" />
+          <mxGeometry x="780" y="850" width="199" height="199" as="geometry" />
         </mxCell>
         <mxCell id="mZaGJj5tZs57-CT8iJ-v-10" value="报 TgModeLockedWhileInsufflating&#xa;failDesired(Rejected)" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="272" y="1345" width="259" height="101" as="geometry" />
         </mxCell>
         <mxCell id="mZaGJj5tZs57-CT8iJ-v-11" value="按固定顺序差分:&#xa;0x05 模式 → 0x03 压力 →&#xa;0x01 流量档位 → 0x04 流量预设 →&#xa;0x02 排烟 → 0x06 加热 →&#xa;0x08 报警音量 → 0x09 清量" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="581" y="1328" width="258" height="137" as="geometry" />
+          <mxGeometry x="1000" y="1208" width="258" height="137" as="geometry" />
         </mxCell>
         <mxCell id="mZaGJj5tZs57-CT8iJ-v-12" value="存在差异字段?" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="634" y="1514" width="151" height="151" as="geometry" />
