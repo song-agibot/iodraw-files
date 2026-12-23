@@ -80,11 +80,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="mZaGJj5tZs57-CT8iJ-v-21" value="否" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.5;entryX=0.5;entryY=0;rounded=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="mZaGJj5tZs57-CT8iJ-v-4" target="mZaGJj5tZs57-CT8iJ-v-5">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="314" y="538" />
-            </Array>
-          </mxGeometry>
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="mZaGJj5tZs57-CT8iJ-v-22" value="否" style="curved=1;startArrow=none;endArrow=block;exitX=0.07;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="mZaGJj5tZs57-CT8iJ-v-5" target="mZaGJj5tZs57-CT8iJ-v-6">
           <mxGeometry relative="1" as="geometry">
